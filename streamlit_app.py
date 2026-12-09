@@ -7,7 +7,7 @@ st.write(
   """Orders that need to be filled.
   """
 )
-from snowflake.snowpark.functions import col, when_matched
+from snowflake.snowpark.functions import col
 
 cnx = st.connection("snowflake")
 session = cnx.session()
